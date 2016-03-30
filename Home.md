@@ -6,7 +6,10 @@ Welcome to the mixit16 wiki!
     * Equipe distribue
     * Ever green master branch
     * Knowledge transfert from consultants
-* C'est quoi une PR
-* Avantages
-* Drawbacks, pitfalls
+* Pull Requests are a way to start a discussion about new code
+    * Learning
+    * Ownership
+    * Shared Knowledge
+* Pull Requests are a way to start a discussion about THE PRODUCT
+* Drawbacks/Pitfalls/Good Practices
 * Q&A
