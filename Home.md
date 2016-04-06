@@ -6,6 +6,7 @@ Welcome to the mixit16 wiki!
     * Equipe distribue
     * Ever green master branch
     * Knowledge transfert from consultants
+    * New battle field for Bonitasoft (Technologies, ...)
 * Pull Requests are a way to start a discussion about new code
     * Learning
     * Ownership
