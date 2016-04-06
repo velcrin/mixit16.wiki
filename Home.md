@@ -1,5 +1,7 @@
 Welcome to the mixit16 wiki!
 
+Should we need a `tools` section (slack/jenkins/github/docker => slack jenkins integration, slack github integration, github pull request builder jenkins plugin) ?
+
 * Intro
     * Bonita, nous, gens
 * Context projet, nos contraintes
